@@ -29,3 +29,11 @@ Melhora 3: Implementação e melhoria visual do Dashboard.
 - Realizei a alteração das cores dos gráficos e dos textos presentes de forma a deixar o Dashboard mais apresentável e harmônico. Por ser uma análise de faturamento simples, gráficos com uma cor só bastava, já que outros períodos não seriam comparados dessa vez.
 
 Melhoria 4: Com meu processo de aprendizado avançando, implementei medidas DAX pra que os cálculos pra exibição dos dados fossem feitos de forma automática respeitando os filtros selecionados. No momento a medida DAX sendo utilizada é a de Faturamento, porém criei outras como treinamento, que não serão usadas nesse momento.
+
+Resultado final:
+
+<img width="1309" height="769" alt="AdobeExpressPhotos_0add9e7397b34668a756480b545dc6e9_CopyEdited" src="https://github.com/user-attachments/assets/f1bd65ed-1f8e-45eb-9580-64f0451a1f4f" />
+
+
+Comentários: Considerando que esse foi meu primeiro Dashboard, acredito que esse foi um resultado satisfatório.
+
