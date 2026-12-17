@@ -1,39 +1,64 @@
-• Projetos Power BI
- Aqui se encontram meus projetos iniciais em Power BI.
+# Projetos Power BI
 
+Projetos de Power BI desenvolvidos durante meus estudos de análise de dados, com foco em transformar dados brutos em dashboards claros e úteis para a tomada de decisão.
 
-## Projeto 1 - Dashboard de análise de vendas ##
+## Ferramentas e técnicas
 
-- Após importar a base de dados disponibilizada pela Hashtag Treinamentos, realizei um tratamento básico de dados através do Power Query, normalização pra unir as colunas que representavam o nome dos clientes, alteração do nome de colunas pra representar melhor o que elas significavam.
-- Pude aprender a criar gráficos de cartões, gráficos de barras e colunas.
-- Aprendi a criar segmentação de dados, implementando botões pra que os dados fossem filtrados por país.
+- Power BI Desktop
+- Power Query (tratamento e normalização de dados)
+- Medidas DAX
+- Segmentação de dados interativa
+- Visualização de dados (cartões, gráficos de barras e colunas)
 
+---
 
-Esse era o visual inicial, do que foi ensinado por eles:
+## Projeto 1 — Dashboard de análise de vendas
 
-  <img width="895" height="497" alt="Screenshot 2026-12-17 183006_edited" src="https://github.com/user-attachments/assets/5e7e168b-98a0-4215-98b1-d33fe6dc2a59" />
+Dashboard de faturamento construído a partir da base de dados disponibilizada pela Hashtag Treinamentos. O objetivo foi sair do visual básico do tutorial e criar uma visão mais completa e legível para quem não tem conhecimento técnico.
 
-É um gráfico bem simples, então a partir disso comecei a trabalhar formas de extrair mais dados da tabela, trabalhar com visuais e deixar a informação mais legível, visto que a intenção com o Dashboard é transmitir as informações de forma legível pra quem talvez não tenha um conhecimento tão técnico. 
+### Principais insights
 
-Melhora 1: Mais um gráfico.
+- Faturamento total de **64,17 milhões** no período analisado (jun/2021 a ago/2023).
+- A marca **Contoso** lidera o faturamento, seguida por Litware e Proseware.
+- Apenas dois produtos concentram a maior parte das vendas: a **Telephoto Conversion Lens X400 Prata (43,25%)** e o **DVD M360 Preto (21,95%)** — juntos, cerca de 65% do faturamento, um sinal de forte concentração em poucos itens.
+- O pico mensal de faturamento ocorreu em **novembro de 2021**.
 
-- Pensei em implementar um gráfico que mostrasse o top 10 dos produtos que mais contribuíram pro faturamento da empresa, o que ajudaria nas tomadas de decisão na hora de comprar, investir ou planejar campanhas buscando o aumento do lucro. Pesquisei por informações de como faria e executei essa implementação.
+### Tratamento dos dados
 
-Melhora 2: Decisão por uma segmentação com botões.
+Após importar a base, realizei o tratamento no Power Query: normalização para unir as colunas que representavam o nome dos clientes e renomeação de colunas para deixar o significado de cada campo mais claro.
 
-- No tutorial inicial, a ideia era que a seleção da segmentação fosse através de "checkboxes", o que atrapalhava tanto na harmonia do Dashboard quanto na modernização da forma de filtrar os dados. Sendo assim, optei por alterar a segmentação pra botões, incluindo a opção de selecionar tudo pois notei que o usuário poderia filtrar dados sem perceber e visualizar apenas uma faixa dos dados, o botão de Selecionar tudo também serviria pra limpar a seleção.
+### Visual inicial
 
-Melhora 3: Implementação e melhoria visual do Dashboard.
+Esse era o visual ensinado no tutorial:
 
-- Utilizando as funções do próprio Power BI, criei uma logo pra uma empresa fictícia chamada de H Hashtag, levei o gráfico de cartão que mostrava o faturamento geral pro canto direito e mantive a logo do lado esquerdo.
-- Realizei a alteração das cores dos gráficos e dos textos presentes de forma a deixar o Dashboard mais apresentável e harmônico. Por ser uma análise de faturamento simples, gráficos com uma cor só bastava, já que outros períodos não seriam comparados dessa vez.
+<img width="895" height="497" alt="Visual inicial do dashboard" src="https://github.com/user-attachments/assets/5e7e168b-98a0-4215-98b1-d33fe6dc2a59" />
 
-Melhoria 4: Com meu processo de aprendizado avançando, implementei medidas DAX pra que os cálculos pra exibição dos dados fossem feitos de forma automática respeitando os filtros selecionados. No momento a medida DAX sendo utilizada é a de Faturamento, porém criei outras como treinamento, que não serão usadas nesse momento.
+A partir dele, trabalhei formas de extrair mais informação da tabela e deixar o dashboard mais legível.
 
-Resultado final:
+### Melhoria 1 — Top 10 produtos por faturamento
 
-<img width="1309" height="769" alt="AdobeExpressPhotos_0add9e7397b34668a756480b545dc6e9_CopyEdited" src="https://github.com/user-attachments/assets/f1bd65ed-1f8e-45eb-9580-64f0451a1f4f" />
+Implementei um gráfico com os 10 produtos que mais contribuíram para o faturamento da empresa. Essa visão ajuda em decisões de compra, investimento e planejamento de campanhas voltadas ao aumento do lucro. Pesquisei como construir o visual e fiz a implementação.
 
+### Melhoria 2 — Segmentação com botões
 
-Comentários: Considerando que esse foi meu primeiro Dashboard, acredito que esse foi um resultado satisfatório.
+No tutorial, a segmentação por país era feita com checkboxes, o que prejudicava a harmonia visual e a usabilidade. Troquei por botões, incluindo a opção **"Selecionar tudo"**: assim, o usuário não corre o risco de visualizar apenas uma faixa dos dados sem perceber, e o botão também serve para limpar a seleção.
 
+### Melhoria 3 — Identidade visual
+
+Criei uma logo para uma empresa fictícia (H Hashtag), reposicionei o cartão de faturamento geral e ajustei cores de gráficos e textos para um visual mais apresentável e harmônico. Como é uma análise de faturamento simples, sem comparação entre períodos, uma única cor nos gráficos foi suficiente.
+
+### Melhoria 4 — Medidas DAX
+
+Implementei medidas DAX para que os cálculos sejam feitos automaticamente, respeitando os filtros selecionados. A medida em uso no dashboard é a de **Faturamento**; outras foram criadas como treinamento.
+
+### Resultado final
+
+<img width="1309" height="769" alt="Resultado final do dashboard" src="https://github.com/user-attachments/assets/f1bd65ed-1f8e-45eb-9580-64f0451a1f4f" />
+
+### Como abrir
+
+Baixe o arquivo `.pbix` deste repositório e abra no Power BI Desktop (gratuito).
+
+---
+
+*Primeiro dashboard que construí — um resultado satisfatório para o início dos estudos, e a base para os próximos projetos.*
